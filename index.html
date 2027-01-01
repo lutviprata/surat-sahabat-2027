@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#34392d">
+  <meta name="description" content="Sebuah surat untuk mereka yang tumbuh bersamaku. Dari Luthvi Pratama, 1 Januari 2027.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta property="og:url" content="https://lutviprata.github.io/surat-sahabat-2027/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sebelum Dunia Menjadi Begitu Luas">
+  <meta property="og:description" content="Sebuah surat untuk mereka yang tumbuh bersamaku. — Luthvi Pratama">
+  <title>Sebelum Dunia Menjadi Begitu Luas — Luthvi Pratama</title>
+  <link rel="preload" href="assets/fonts/AlexBrush.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/paper/desk.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="sealed">
+  <header id="opening" aria-label="Amplop Tahun Baru">
+    <div class="desk-print print-left" data-photo="field" aria-hidden="true"></div>
+    <div class="desk-print print-right" data-photo="sofa" aria-hidden="true"></div>
+    <div class="invitation">
+      <p class="occasion" lang="en">A New Year’s Letter</p>
+      <div class="envelope" lang="en">
+        <div class="insert">Selamat Tahun Baru, coy.</div>
+        <div class="pocket"></div>
+        <div class="flap">
+          <div class="flap-paper"></div>
+          <span class="address">To: My Dear Friends</span>
+        </div>
+        <img class="seal" src="assets/paper/seal.webp" alt="" draggable="false">
+        <div class="sender">
+          <span>From: Luthvi</span>
+          <time datetime="2027-01-01">January 1st, 2027</time>
+        </div>
+        <svg class="postmark" viewBox="0 0 208 116" aria-hidden="true">
+          <defs>
+            <path id="upper" d="M108 58a42 42 0 1 1 84 0"/>
+            <path id="lower" d="M100 58a50 50 0 0 0 100 0"/>
+            <path id="wave" d="M2 0c17-14 31-14 48-4s31 10 47-1 32-10 46-2"/>
+          </defs>
+          <g fill="none" stroke="currentColor" stroke-width="1.7">
+            <use href="#wave" y="44"/><use href="#wave" y="53"/>
+            <use href="#wave" y="62"/><use href="#wave" y="71"/>
+            <circle cx="150" cy="58" r="55"/>
+            <circle cx="150" cy="58" r="38"/>
+            <circle cx="150" cy="58" r="35" stroke-width=".8"/>
+            <path d="m118 68 17-16 5 4 15-18 10 14 5-4 13 16m-42 9 21-17 14 14m-13-14 5 11m-42 6h39m-32 6h35m-26 5h16"/>
+            <circle cx="138" cy="40" r="6"/>
+          </g>
+          <g fill="currentColor" text-anchor="middle">
+            <text><textPath href="#upper" startOffset="50%">DURIAN GADANG</textPath></text>
+            <text><textPath href="#lower" startOffset="50%">SUMATERA BARAT</textPath></text>
+            <circle cx="104" cy="58" r="2.3"/><circle cx="196" cy="58" r="2.3"/>
+          </g>
+        </svg>
+      </div>
+      <button id="open-letter" type="button" aria-controls="album">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 8 6.3q1 .8 2 0L21 6"/></svg>
+        Buka Surat
+      </button>
+      <p class="whisper" lang="en">Some memories deserve to be remembered.</p>
+    </div>
+  </header>
+
+  <audio id="song" preload="none" loop playsinline src="assets/music/Sheila On 7 - Sebuah Kisah Klasik (Official Audio).mp3"></audio>
+  <button id="music" type="button" aria-label="Putar musik" hidden>
+    <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg>
+    <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg>
+  </button>
+  <span id="audio-status" role="status"></span>
+
+  <main id="album" inert>
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-photo" data-photo="field"></div>
+      <div class="hero-copy">
+        <p class="kicker">Durian Gadang, Sumatera Barat. <span lang="en">January 2027.</span></p>
+        <h1 id="title" tabindex="-1">Sebelum Dunia<br><em>Menjadi Begitu Luas.</em></h1>
+        <p class="subtitle">Sebuah surat untuk mereka yang tumbuh bersamaku.</p>
+      </div>
+      <a class="scroll" href="#dulu" aria-label="Baca kisah kita"><svg viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0v38M4 30l8 8 8-8"/></svg></a>
+    </section>
+
+    <section id="dulu" class="chapter" aria-labelledby="old-title">
+      <div class="spread">
+        <div class="chapter-heading" data-reveal>
+          <p class="kicker">01 &nbsp; / &nbsp; Masa kecil</p>
+          <h2 id="old-title" lang="en">The Good<br><em>Old Days</em></h2>
+          <img class="landscape" src="assets/paper/kampung.svg" loading="lazy" alt="">
+        </div>
+        <div class="prose" data-reveal>
+          <p>Dulu, dunia kita nggak seluas sekarang.</p>
+          <p>Dunia kita cuma sebatas jalan kampung, persawahan, sungai, lapangan bola, dan rumah-rumah yang selalu bisa kita datangi tanpa perlu membuat janji.</p>
+          <p>Sepulang sekolah, kita nggak selalu langsung pulang. Kadang kita bersepeda, menyusuri sawah, mengambil salak, atau mencari petualangan yang bahkan nggak punya tujuan.</p>
+          <p>Ada masa ketika tiga ribu rupiah bisa membeli satu jam kebahagiaan di rental PS. Ketika sore hari terasa begitu panjang, dan Magrib menjadi satu-satunya alasan kita harus berhenti bermain.</p>
+          <p>Kita nggak pernah tahu kapan permainan terakhir itu terjadi.</p>
+          <p>Nggak ada perpisahan resmi. Nggak ada yang bilang kalau hari itu adalah hari terakhir kita bermain sebagai anak kecil.</p>
+          <p>Kita cuma pulang seperti biasanya, lalu perlahan tumbuh dewasa.</p>
+        </div>
+      </div>
+      <blockquote data-reveal>“Dulu kita nggak tahu kalau hari-hari biasa itu nantinya bakal menjadi hari-hari yang paling kita rindukan.”</blockquote>
+    </section>
+
+    <section class="archive" aria-labelledby="archive-title">
+      <div class="archive-intro" data-reveal>
+        <p class="kicker">02 &nbsp; / &nbsp; Album kenangan</p>
+        <h2 id="archive-title" lang="en">Our Little <em>Archive</em></h2>
+        <div class="prose">
+          <p>Kita mungkin bukan kumpulan orang yang rajin mengabadikan setiap pertemuan. Kebanyakan foto kita bahkan cuma ada ketika Lebaran tiba.</p>
+          <p>Padahal, di antara foto-foto yang sedikit ini, ada begitu banyak cerita yang nggak pernah tertangkap kamera.</p>
+        </div>
+      </div>
+      <p class="album-hint">Ketuk foto, lalu balik buat nulis kenangan lo.</p>
+      <div id="gallery"></div>
+      <aside class="note" data-reveal>
+          <p>Foto kita waktu kecil susah banget dicari, anjir. Dulu kayaknya kita terlalu sibuk main sampai lupa kalau suatu hari nanti kita bakal kangen sama masa-masa itu.</p>
+          <p>Untuk sementara, nikmatin foto-foto yang ada dulu. Kalau nanti ketemu foto zaman bocil, gue tambahin. WKWKWK.</p>
+      </aside>
+      <p class="more" lang="en">More memories to be added...</p>
+      <blockquote data-reveal>“Kami terlalu sibuk menikmati kebersamaan, sampai lupa mengabadikannya. Foto kami mungkin sedikit, tetapi cerita kami tidak pernah habis.”</blockquote>
+    </section>
+
+    <section class="chapter" aria-labelledby="growing-title">
+      <div class="spread">
+        <div class="chapter-heading" data-reveal>
+          <p class="kicker">03 &nbsp; / &nbsp; Beranjak dewasa</p>
+          <h2 id="growing-title" lang="en">Growing <em>Up</em></h2>
+          <button type="button" class="snapshot" data-photo="street" aria-label="Buka foto nongkrong di album"></button>
+        </div>
+        <div class="prose" data-reveal>
+          <p>Kita nggak semuanya memulai persahabatan dari waktu yang sama.</p>
+          <p>Ada yang sudah bersama sejak kecil. Ada yang dulu cuma sekadar kenal, sering bercanda, atau bermain bola bersama, tetapi baru benar-benar dekat ketika kita sudah dewasa.</p>
+          <p>Entah bagaimana, setelah bertahun-tahun menjalani kehidupan masing-masing, kita tetap menemukan jalan untuk kembali berkumpul.</p>
+          <p>Dulu kita saling memanggil untuk bermain. Sekarang kita saling membangunkan untuk sarapan.</p>
+          <p>Dulu kita bermain bola sampai Magrib. Sekarang kita badminton, nongkrong, dan menghabiskan sore sambil ngopi.</p>
+          <p>Banyak hal sudah berubah, tetapi rasanya tetap sama.</p>
+        </div>
+      </div>
+      <blockquote data-reveal>“Ternyata, nggak semua hal indah tertinggal di masa kecil. Beberapa di antaranya baru menemukan bentuk terbaiknya ketika kita dewasa.”</blockquote>
+    </section>
+
+    <section class="writing-desk" aria-labelledby="letter-title">
+      <article class="letter" data-reveal>
+        <header>
+          <p class="kicker">1 Januari 2027</p>
+          <h2 id="letter-title" lang="en">A Letter to <em>My Friends</em></h2>
+        </header>
+        <div class="prose">
+          <p class="salutation">Untuk sahabat-sahabat gue,</p>
+          <p>Selamat Tahun Baru 2027, coy.</p>
+          <p>Gue nggak tahu sejak kapan waktu berjalan secepat ini. Rasanya baru kemarin kita masih menjadi anak-anak kampung yang nggak punya banyak pikiran selain besok mau main apa dan mau pergi ke mana.</p>
+          <p>Sekarang kita udah punya kehidupan masing-masing. Ada yang bekerja, ada yang masih kuliah, dan semuanya sedang berusaha mengejar masa depan.</p>
+          <p>Kadang gue kangen banget sama masa-masa dulu. Bukan karena kehidupan sekarang nggak menyenangkan, tetapi karena ada bagian dari diri gue yang rasanya masih tertinggal di sana.</p>
+          <p>Di jalan-jalan kampung yang pernah kita lewati. Di persawahan yang pernah kita jelajahi. Di tempat-tempat sederhana yang pernah menjadi seluruh dunia kita.</p>
+          <p>Tapi setiap gue pulang kampung, gue sadar bahwa ternyata nggak semuanya hilang.</p>
+          <p>Gue masih bisa membangunkan kalian pagi-pagi, ngajak sarapan, nongkrong, badminton, dan ngopi sore.</p>
+          <p>Sesederhana itu, tapi berarti banget buat gue.</p>
+          <p>Mungkin gue jarang ngomong beginian secara langsung. Kalau ngomong langsung juga paling ujung-ujungnya malah saling roasting. WKWKWK.</p>
+          <p>Tapi serius, gue bersyukur banget bisa mengenal kalian.</p>
+          <p>Terima kasih sudah menjadi bagian dari perjalanan hidup gue. Terima kasih untuk setiap tawa, kebodohan, petualangan, dan hari-hari biasa yang ternyata menjadi kenangan luar biasa.</p>
+          <p>Gue nggak tahu sejauh apa kehidupan akan membawa kita pergi. Gue juga nggak tahu sesibuk apa kita nanti ketika masing-masing sudah punya pekerjaan, keluarga, dan tanggung jawab sendiri.</p>
+          <p>Tapi gue harap kita nggak pernah kehilangan alasan untuk kembali.</p>
+          <p>Semoga tahun ini membawa kita semakin dekat dengan impian masing-masing. Semoga orang tua dan keluarga kita selalu diberikan kesehatan. Semoga kita semua diberikan umur panjang untuk menyaksikan satu sama lain berhasil.</p>
+          <p>Dan semoga suatu hari nanti, ketika rambut kita sudah memutih dan anak-anak kita mulai tumbuh, kita masih bisa duduk di meja yang sama, memesan kopi, dan menertawakan kebodohan-kebodohan kita waktu kecil.</p>
+          <p>Gue harap, sejauh apa pun dunia membawa kita pergi, kita masih punya tempat untuk pulang dan orang-orang untuk diajak mengingat siapa diri kita sebelum dunia menjadi begitu luas.</p>
+          <p>Panjang umur persahabatan.</p>
+          <p>Panjang umur segala hal baik yang pernah dan akan kita lalui bersama.</p>
+          <p>Selamat Tahun Baru 2027, saudara-saudaraku.</p>
+          <p class="signature">— Luthvi</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="closing" aria-labelledby="farewell">
+      <blockquote data-reveal>“Kita sudah meninggalkan masa kecil, tetapi semoga kita tidak pernah meninggalkan satu sama lain.”</blockquote>
+      <button type="button" class="last-photo" data-photo="friends" aria-label="Buka foto bersama di album" data-reveal></button>
+      <h2 id="farewell" lang="en" data-reveal>Somewhere,<br><em>We Are Still Kids.</em></h2>
+      <p class="kicker" lang="en">Happy New Year 2027.</p>
+      <a class="revisit" href="#archive-title">Lihat album lagi <span aria-hidden="true">↑</span></a>
+    </section>
+    <footer>
+      <p lang="en">Made with love.<br>From Bandung to Durian Gadang.</p>
+      <p>Luthvi Pratama © 2027</p>
+    </footer>
+  </main>
+
+  <dialog id="viewer" aria-label="Foto kenangan">
+    <button id="close-viewer" type="button" aria-label="Tutup foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <p class="kicker" id="photo-position" aria-live="polite"></p>
+    <div class="photo-stage">
+      <figure id="photo-front"><div class="film"></div><figcaption></figcaption></figure>
+      <div id="photo-back" hidden>
+        <p class="kicker">Di balik foto</p>
+        <label for="memory"></label>
+        <textarea id="memory" rows="5" maxlength="800" placeholder="Yang gue ingat..." aria-describedby="save-status"></textarea>
+        <p id="save-status" role="status"></p>
+      </div>
+    </div>
+    <div class="photo-actions">
+      <button type="button" id="prev" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+      <button type="button" id="flip" aria-controls="photo-back" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 0 1 16-4l2 3m0-6v6h-6M21 14A9 9 0 0 1 5 18l-2-3m0 6v-6h6"/></svg>
+        <span>Balik foto</span>
+      </button>
+      <button type="button" id="next" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
